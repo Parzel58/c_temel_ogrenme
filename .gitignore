@@ -1,0 +1,8 @@
+build/
+cmake-build-*/
+.idea/
+*.exe
+*.o
+*.pyc
+__pycache__/
+ornek.txt
