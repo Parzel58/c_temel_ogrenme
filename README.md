@@ -1,4 +1,4 @@
-# C Programlama Cozum Arshivi
+# C Programlama Cozum Arsivi
 
 Bu repo C programlama dilinde temel, orta ve zor seviye 100 soru-cozum dosyasindan olusur.
 Her `.c` dosyasi tek basina derlenip calistirilabilir.
